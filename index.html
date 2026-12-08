@@ -1,27 +1,90 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="uk">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Резюме - Варіант 24</title>
-</head>
-<body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Резюме — Чабан Артем</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="light">
     <header>
-        <h1>Ваше Ім'я та Прізвище</h1>
-        <p>Студент / Web Developer</p>
+      <button type="button" id="theme-toggle">Змінити тему</button>
+      <h1>Чабан Артем Назарович</h1>
+      <p><strong>Місто:</strong> Львів, Україна</p>
+      <p>
+        <strong>Email:</strong>
+        <a href="mailto:artem.chaban.kb.2025@lpnu.ua">artem.chaban.kb.2025@lpnu.ua</a>
+      </p>
     </header>
+
     <main>
-        <section>
-            <h2>Освіта</h2>
-            <p>Спеціальність: Комп'ютерні науки</p>
-        </section>
-        <section>
-            <h2>Досвід</h2>
-            <p>Розробка вебпроєктів, HTML, React</p>
-        </section>
+      <section id="objective">
+        <h2>Мета</h2>
+        <p>
+          Здобути посаду фахівця з кібербезпеки, де я зможу застосувати свої знання з інформаційної безпеки, зробити внесок у захист систем та розвиватися професійно.
+        </p>
+      </section>
+
+      <section id="education">
+        <h2>Освіта</h2>
+        <ul>
+          <li>Школа №44 імені Тараса Шевченка (2014–2025) — Повна загальна середня освіта</li>
+          <li>Національний університет «Львівська політехніка» (2026–2029) — Спеціальність «Кібербезпека та захист інформації»</li>
+        </ul>
+      </section>
+
+      <section id="experience">
+        <h2>Досвід роботи</h2>
+        <p>
+          Офіційного досвіду роботи наразі немає. Володію здатністю до швидкого навчання, аналітичним мисленням та уважністю до деталей. Відкритий до стажування у сфері кібербезпеки.
+        </p>
+      </section>
+
+      <section id="skills">
+        <h2>Навички та вміння</h2>
+        <h3>Технічні навички</h3>
+        <ul>
+          <li>Основи аудиту інформаційної безпеки</li>
+          <li>Основи програмування (C#, Python, JavaScript)</li>
+          <li>Знання нормативно-правового забезпечення кібербезпеки</li>
+        </ul>
+        <h3>Особисті якості</h3>
+        <ul>
+          <li>Уміння працювати в команді</li>
+          <li>Відповідальність та уважність до деталей</li>
+          <li>Здатність швидко опановувати нові технології</li>
+        </ul>
+      </section>
+
+      <section id="references">
+        <h2>Рекомендації</h2>
+        <p>Рекомендації надаються за запитом.</p>
+      </section>
+
+      <section id="employer-comments">
+        <h2>Коментарі попередніх роботодавців</h2>
+        <div id="comments-container">Завантаження коментарів...</div>
+      </section>
     </main>
+
     <footer>
-        <p>Контакти: myemail@example.com</p>
+      <hr />
+      <p>&copy; 2026 Чабан Артем</p>
+      <p style="font-size: 0.8em; color: gray;" id="system-info"></p>
     </footer>
-</body>
+
+    <div id="feedback-modal" class="modal">
+      <h3>Форма зворотного зв'язку</h3>
+      <form action="https://formspree.io/f/xgakdnzk" method="POST">
+        <input type="text" name="name" placeholder="Ім'я" required style="width: 100%; margin-bottom: 10px; padding: 5px;" /><br />
+        <input type="email" name="email" placeholder="Email" required style="width: 100%; margin-bottom: 10px; padding: 5px;" /><br />
+        <input type="tel" name="phone" placeholder="Номер телефону" required style="width: 100%; margin-bottom: 10px; padding: 5px;" /><br />
+        <textarea name="message" placeholder="Ваше повідомлення" required style="width: 100%; margin-bottom: 10px; padding: 5px;"></textarea><br />
+        <button type="submit" style="padding: 5px 15px; background: #267f79; color: white; border: none;">Надіслати</button>
+        <button type="button" id="close-modal" style="padding: 5px 15px; margin-left: 10px;">Закрити</button>
+      </form>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
 </html>
